@@ -466,7 +466,8 @@ jobs:
           # Generate and save README.md locally
           begin
               header = File.exist?('terminal_header.md') ? File.read('terminal_header.md') : ""
-              File.write('README.md', header + "\n" + new_readme)
+              footer = File.exist?('terminal_footer.md') ? File.read('terminal_footer.md') : ""
+              File.write('README.md', header + "\n" + new_readme + "\n" + footer)
           rescue StandardError => e
               comment_text = "@#{ENV.fetch('EVENT_USER_LOGIN')} Couldn't update README.md locally. Move *was* saved, however."
               error_notification(ENV.fetch('REPOSITORY'), ENV.fetch('EVENT_ISSUE_NUMBER'), 'confused', comment_text, e)

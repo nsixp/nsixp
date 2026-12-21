@@ -1,54 +1,55 @@
 ```text
 ➜  ~ fastfetch
 
-                 @@=   .@@                   naufalitmam@github
-               -@@@o##@@@@@@=#   @    .@@@   -------------------------
-        #@#.   o@@@@@@@@@@@@@@##@@  @@@@@@   OS        Naufal Itmam L
-@@     o@@@@@#@@@@@@@@@@@@@@@@@@@=  @@@@@@   Host      Telkom University Purwokerto
-@@        #@#@@@@@@@@@@@@#@@@@@@@@ -@@@@@@   Kernel    Full-Stack Developer
-.=    o@@@@@@@@#@@#@@@@@@@@@@@@@@@@@@@@@@@   Shell     zsh + oh-my-zsh
-       #@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@   Location  Purwokerto, ID
-        o@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@   
-     #@#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@   contact
-     #@@@@@@@@@@@@@@@@#@@@@@@@@@@@@@@@@@@@   -------
-       @@@@@@@@@@@@#@#@#@@@@@@#@@@@@@@@@@@   Web       dribbble.com/nephdev
-      =@@@@@@@@@@@@@@@@@@@@@@@@@o@@@@@@@@@   LinkedIn  linkedin.com/in/naufalitmam
-      @@@@@@@@@@@@@@#o@@@@@@@@@@@@@@@@@@@@   Instagram @nafxlab
-    o#@@@@@@@@@@@@@@@.@@@@@@@@@@@@@@@@@@@@   
-    --@@@@@@#@@@@@@@@. .#@@@@@@@@@@@@@@@@@             ░▒▓██████████████▓▒░
-      #@@@@@@@@@o@=#.-##o@@#@@@@@@@@@@@@@@   
-     #@@@@#@@@@@#@o  ----@@@@@@@@@@@@@@@@@   
-       =@ #@@@@@@@@#-  .@@@@@@@-=@#          
-       -# o@#@@@@@@@-  @--@@@@  .@           
-          .@.@@@@@@@@@@=-@@##@@# o           
-      o@@  o #@@@@@@@@@@ @@@@###             
-      =@@   -.@@@@@@@@#=-o#o#oo=             
-       ..      @@@@##-@ooooo.o#o.            
-               -.=@##oo##o-##### .           
-              #######ooo oo###. ..           
-             =########==oooo.--=o=           
-               #==o## =oo==- =o==oo          
-               ooooo oo-= -=ooo@@## .@@      
-                #o.=ooooo-o-= . o##@ @@#     
-               o#o=o=.oo-#@      @@@@@@@     
-               #-o== ###@@@      o=##@@o     
-➜              .oo  oo@#@ o         #=
+                 +#:...-@%+                  naufalitmam@github
+               :@:@%%@@@%#@#%*- .%   .*@@@   -------------------------
+.=     :@@@@=:-@%@@@@@@@@@@@@@#%#=  @@@@@@   OS        Naufal Itmam L
+@@       :@@@#@@#%@@@##@@@@%@@@##%  @@@@@@   Host      Telkom University Purwokerto
+ .    :%%@@@@@@*#**#@@@@@@@@@#@@=*##@@@@@@   Kernel    Full-Stack Developer
+       :-=@@@@%@@@@@@@@@@@@@#%@@@@%@@@@@@@   Shell     zsh + oh-my-zsh
+        +%@@%%#@%@@@@@@@@@@%@@%%@%%@@@@@@@   Location  Purwokerto, ID
+     =#@@@@#@@@@@@@##@@@@@@@@@@%#*@@@@@@@@   
+       #@%#@@@@@@@%+#%**@@@@@#*@%@@@@@@@@@   stack
+       @@#@%##@#%@%*#%#%#@@@@%@#*@@@@@@@@@   -----
+      %%%@@##@%@%%@%*:=@@@@@%#%@%@@@@@@@@@   Lang      TypeScript · JavaScript · Java · C
+    .=+@@@@@*%@@*@@#@  ##%@%@@@@@#@@@@@@@@   Web       Next.js · React · Node.js
+      .@@@@%@@@@=%##-.=*:+#*@@@@@%@#@@@@@@   Focus     Full-Stack Web Development
+     =*@@@*#%%##%#-  ..:.-@@@@#@#=#**@@@@@   
+       -% *%##@@@@@+.  .=@#%@@* :##                    ░▒▓██████████████▓▒░
+       .  =#=@@@@@@@:=-+ +#+%%+ .#           
+       ++  + =@@*%@@@%%# @#**+*#             
+       @#.    +@@@@@@@#+::***##+             
+               %@@#++ :****===##             
+              .-  ++#***+::####:             
+              ######**+ =**#-  :-:           
+               +**=**. =+-.   .:--=          
+               *=:*= ===: ::=:==**=. @@.     
+                *+ -=-=*-.+ :    .=*.-@%     
+               +* :--:#+=@@      #@@%@@@     
+               .=+. -*##@#.         *:.
 
 ➜  ~ 
 ```
 
+## `>_` about
+
 ```text
-➜  ~ cat about.md
+$ whoami
+Naufal Itmam L — Full-Stack Developer & Next.js enthusiast.
 
-  Naufal Itmam L (nsixp)
-  Full-Stack Developer · Next.js enthusiast
-
-  🎓  Telkom University Purwokerto
-  📍  Purwokerto, Indonesia
-  🌐  https://dribbble.com/nephdev
-  💼  https://linkedin.com/in/naufalitmam
-  📸  https://instagram.com/nafxlab
+$ cat about.txt
+Mahasiswa Telkom University Purwokerto yang fokus di pengembangan web.
+Suka membangun produk end-to-end — dari UI yang rapi sampai backend yang solid.
+Saat ini banyak ngulik Next.js dan ekosistem web modern.
 ```
+
+
+## `>_` stats
+
+<p>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=nsixp&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&ring_color=58a6ff" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nsixp&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top languages" />
+</p>
 
 ## `>_` Naufal's Open Chess
 
@@ -102,3 +103,22 @@ Something off? [Open an issue](https://github.com/nsixp/nsixp/issues) and mentio
 
 | moves | who |
 | ----- | --- |
+
+
+---
+
+## `>_` contact
+
+```text
+$ cat contact.txt
+
+  web       https://dribbble.com/nephdev
+  linkedin  https://linkedin.com/in/naufalitmam
+  instagram https://instagram.com/nafxlab
+  github    https://github.com/nsixp
+```
+
+```text
+$ echo "thanks for visiting!"
+thanks for visiting!
+```
