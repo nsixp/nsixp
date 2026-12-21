@@ -349,11 +349,16 @@ jobs:
                          'Game terminated. Something went wrong.'
                        end
 
+          turn = (game.board.active_color) ? 'black (solid)' : 'white (hollow)'
           new_readme = <<~HTML
 
-            ## Naufal's Community Chess Tournament
+            ## `>_` Naufal's Open Chess
 
-            **#{game_state}** This is open to ANYONE to play the next move. That's the point. :wave:  It's your turn! Move a #{(game.board.active_color) ? 'black (solid)' : 'white (hollow)'} piece.
+            ```text
+            status : #{game_state}
+            turn   : #{turn}
+            tip    : click a move -> submit the issue -> the board updates itself
+            ```
 
           HTML
 
@@ -386,16 +391,16 @@ jobs:
           if game.over?
             new_readme.concat <<~HTML
 
-              ## Play again? [![](https://raw.githubusercontent.com/#{ENV.fetch('REPOSITORY')}/main/chess_images/new_game.png)](https://github.com/#{ENV.fetch('REPOSITORY')}/issues/new?title=chess%7Cnew&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.)
+              #### `>_` game over — [play again?](https://github.com/#{ENV.fetch('REPOSITORY')}/issues/new?title=chess%7Cnew&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.)
 
             HTML
           else
             new_readme.concat <<~HTML
 
-              #### **#{(game.board.active_color) ? 'BLACK (solid)' : 'WHITE (hollow)'}:** It's your move... to choose _where_ to move...
+              #### `#{(game.board.active_color) ? 'black' : 'white'}>` your move — pick a square
 
-              | FROM | TO - _just click one of the links_ :) |
-              | ---- | -- |
+              | from | to (click a link) |
+              | ---- | ----------------- |
             HTML
 
             good_moves.each do |move|
@@ -405,20 +410,19 @@ jobs:
 
           new_readme.concat <<~HTML
 
-            Ask a friend to take the next move: [Share on Twitter...](https://twitter.com/share?text=I'm+playing+chess+on+a+GitHub+Profile+Readme!+Can+you+please+take+the+next+move+at+https://github.com/nsixp)
+            <details>
+            <summary><code>>_ how it works</code></summary>
+            <br>
 
-            **How this works**
+            Click a move link → a pre-filled GitHub Issue opens → hit <b>Submit new issue</b> → a GitHub Actions workflow validates the move, updates the board, and commits the new state. No magic, just Actions.
 
-            When you click a link, it opens a GitHub Issue with the required pre-populated text. Just push "Create New Issue". That will trigger a [GitHub Actions](https://github.blog/2020-07-03-github-action-hero-casey-lee/#getting-started-with-github-actions) workflow that'll update my GitHub Profile _README.md_ with the new state of the board.
+            Something off? [Open an issue](https://github.com/#{ENV.fetch('REPOSITORY')}/issues) and mention <code>cc @nsixp</code>.
+            </details>
 
-            **Notice a problem?**
+            **`> last moves`**
 
-            Raise an [issue](https://github.com/#{ENV.fetch('REPOSITORY')}/issues), and include the text _cc @nsixp_.
-
-            **Last few moves, this game**
-
-            | Move  | Who |
-            | ----- | --- |
+            | move | by |
+            | ---- | -- |
           HTML
 
           # Read recent moves from local file instead of API calls to avoid rate limiting
@@ -438,9 +442,9 @@ jobs:
 
           new_readme.concat <<~HTML
 
-            **Top 20 Leaderboard: Most moves across all games, except me.**
+            **`> leaderboard`** <sub>(top 20, all games)</sub>
 
-            | Moves | Who |
+            | moves | who |
             | ----- | --- |
           HTML
 
