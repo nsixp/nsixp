@@ -23,7 +23,7 @@ WWMMW%%%%#M&a-l,:^1tfv-     !_]t0#W#
 ➜  ~
 ```
 
-## Naufal's Community Chess Tournament
+## nepy's Community Chess Tournament
 
 **Game is in progress.** This is open to ANYONE to play the next move. That's the point. :wave:  It's your turn! Move a white (hollow) piece.
 
