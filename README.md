@@ -63,11 +63,18 @@
 ```text
 ➜  ~ cat about.txt
 
-Naufal Itmam L — Full-Stack Developer & Next.js enthusiast.
+Naufal Itmam Labibi is a second-year Informatics Engineering student at
+Telkom University Purwokerto with a strong interest in full-stack web
+development. He likes building things that work well and feel good to use,
+from clean interfaces to solid backend logic. Right now he spends most of
+his time learning and building with Next.js and the modern web ecosystem.
 
-Mahasiswa Telkom University Purwokerto yang fokus di pengembangan web.
-Suka membangun produk end-to-end — dari UI yang rapi sampai backend yang solid.
-Saat ini banyak ngulik Next.js dan ekosistem web modern.
+Outside of class, Naufal enjoys exploring new technologies and trying out
+ideas through personal projects. It is his way of practicing, making
+mistakes, and getting better at both the creative and technical side of
+development. Lately he has also been learning 2D game development with
+Godot to get a better sense of interaction and user experience from a
+different angle.
 ```
 
 ## `>_` stats
