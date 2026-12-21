@@ -1,58 +1,90 @@
 ```text
 ➜  ~ fastfetch
 
-                :@.::-=@%-                 naufalitmam@github
-        ..     @%@@@@@@%@%@@#+.#   +@@@@   -------------------------
-@@     :@@@@##@%%@@@@@@@@@@@@%#+  %@@@@@   OS        Naufal Itmam L
-*#    :==#%@@@%##+%@@@@@@@%#@@*%##@@@@@@   Host      Telkom University Purwokerto
-       =*@@@@%@@@@@@@@@@@@@%@@%@#@@@@@@@   Kernel    Full-Stack Developer
-      .:#@@%%#@@@@@@@@@@@@#@%%@@%@@@@@@@   Shell     zsh + oh-my-zsh
-     =%@@@%@@@@@@@@#%%#%%@@%#@@@%@@@@@@@   Location  Purwokerto, ID
-      =%%@@%#@#%%%##%##@@@%@%@##%@@@@@@@   
-    :=%%%@@*#%@@%%%@.#%%@@@#%@%%#@@@@@@@   stack
-      +@@@%%#@@=@%@*.:-:#%#@@@%%@%@@@@@@   -----
-     =#@@@#%%%#%#=  .==.+@@%@@#=%%=@@@@@   Lang      TypeScript · JavaScript · C
-       :%:#%#@@@@@@:  .=%#%@@= %#          Web       Next.js · React · Node.js
-          #*#@@@@@#*#+=.%*+%#+ -           Focus     Full-Stack Web Development
-      .@# :. %@@@@@@%#=:+***##:            
-              -*#+=::****=:###-                      ░▒▓██████████████▓▒░
-             =#*==##*+-.:*##*:..           
-             -####+++ =++-   .:--          
-              =+:=+:==-. :.=--**== =@:     
-               ++.:=:*+::= :   :##=:@@     
-              .=+.::+##@##     *%#%%@@
+                              =*         =@%
+                              ##.::..::--=*%+:
+                           +: -@:.-=#%%@@@%#%%*+::=-    .+         =####
+                           @%*#@@@@@@@@%%%%%@=-@@%##-. :#.     :+#@@@@@@
+:%#.         .+@@@@@@%*-+@@@%%@@@@@@@@@@@@@@@##@@@@%##=#=     =@@@@@@@@@
+*@@+              .*##*#%%%%#@=#@@@#+*#%%%%##%%%%%%@===*+#   .@@@@@@@@@@
+ .:            .:=+##%%@@#+=++*.=*+%##@@%%@@@%#%=##@@:*+-#=*+#@@@@@@@@@@
+           -+#%@@%%@@@@@*+-*#***-*%@@@@@@%**@@@#= -@@%#---+*+@@@@@@@@@@@
+              ::#@@@@@%@%@@@@@@@@@@@@@@@@@@@@@%@#@%@%%+@#%%*@@@@@@@@@@@@
+               #%%@@####%@@%%@@@#%%@%%%%%%%@@@@#@@%%#:+%@%%%@@@@@@@@@@@@
+         ..:--+#%@@@%%%%%@@@@@@@= +@@@@@@@@@:#@%@%%@*+%%**%@@@@@@@@@@@@@
+         .+%@@@@@@@#%%%@@@@@@@@@%: =#%%##+*@:#@@%+*@#*%#=*#@@@@@@@@@@@@@
+            .#%%%**#@@@%%@@@@@@%**=#%****#@@%%@@#+*#=#@@#%#@@@@@@@@@@@@@
+            *%%#%%%%*=*#@#%%%%#%#-:#%%##+:*@%#+%@==%##+:*#%@@@@@@@@@@@@@
+           -%%%@%#@%##%*+%%%%@%%*=.=====+*+@%@##@+-@%%+**@%@@@@@@@@@@@@@
+           %%%%%*#%%:=%#=%@%@%%%*#=..:-%%%+@%%@@%#*%@%-#%%%@@@@@@@@@@@@@
+       .:-=#@%%#@@%@*#*%@@@@#@@%*#@#   %%@@@@%@%##@%@@@%#*%@@@@@@@@@@@@@
+           +%#%@%@%#+==@#@*.-%@*%*=.  ...  +*%%*%@@#:#%%@#%%##@@@@@@@@@@
+           .#@@@@%%#%%%#*%:-.=*=      .+=:::+=+=-+*@*=#%-#%%+*=@@@@@@@@@
+         .:#@@%@#:=#*%%%#*=*+:.:     ..::.. :%@#*=*@@@+* =%@-+ @@@@@@@@@
+         :-=--#@  =##%#=@@%@@@@@:        :+#@@@@@@#@+:.-+%%+ . -===+++==
+             .-   +#*==@@@@@@@@@@*-    :..:.:=+###@=    #+
+                   #- .@@%#@@@@#*+:  . ::  -++*+=#%-    =.
+                   *   %@@++*%%*#%#==%#:   @#+.- -*=*-
+           .#@#:   :   .%@@@@%#@@@@@+@#%:  =+=*****#**.
+            ++=-         -@@@@%@@@%%::   .--+***++=-. ..
+                          :##%#*-::.  -:-=**+=-:   .:=*:
+                           . ::=:  ..:=**+*+.  .:**##=.
+                        :*+=:..==*#****+=-. .-*#####:
+                       .*#######*=:-*+.   :**+=-      .::
+                         .=***+=  :*:   :=+=.            :
+                          ==   .-*=.   ==-:...     : ..::-=:
+                          .==:=*=. :===---  .--.:---:+=+===+:  .%@*:
+                            +*:   :=.  *=-..-:  .         .:=   :@@+
+                           +*:  .---  =*:.  ..           =%@%*=-%@@%
+                           =   :..:  :*=:.:#%*          :*#*+#%*@@@*
+                           :==:.   --*%+=@@%: .               ==::.
 
-➜  ~ 
+  naufalitmam@github
+  ─────────────────────────────────
+  OS        Naufal Itmam L
+  Host      Telkom University Purwokerto
+  Kernel    Full-Stack Developer
+  Shell     zsh 5.9 + oh-my-zsh
+  Locale    Purwokerto, Indonesia
+  Focus     Next.js · React · Node.js
+  Web       dribbble.com/nephdev
+
+➜  ~
 ```
 
 ## `>_` about
 
 ```text
-$ whoami
+➜  ~ cat about.txt
+
 Naufal Itmam L — Full-Stack Developer & Next.js enthusiast.
 
-$ cat about.txt
 Mahasiswa Telkom University Purwokerto yang fokus di pengembangan web.
 Suka membangun produk end-to-end — dari UI yang rapi sampai backend yang solid.
 Saat ini banyak ngulik Next.js dan ekosistem web modern.
 ```
 
-
 ## `>_` stats
 
 ```text
-➜  ~ gh stats --user nsixp
+➜  ~ gh stats nsixp
+
+  github.com/nsixp
+  ──────────────────────────────────────────
+  Public repos    25          Followers     3
+  Total stars      8          Following     2
+
+➜  ~ top-langs --user nsixp
+
+  HTML          ████████████░░░░░░░░  25.0%  (6)
+  JavaScript    ██████████░░░░░░░░░░  20.8%  (5)
+  TypeScript    ████████░░░░░░░░░░░░  16.7%  (4)
+  CSS           ████████░░░░░░░░░░░░  16.7%  (4)
+  Go            ████░░░░░░░░░░░░░░░░   8.3%  (2)
+  C / C# / SCSS ████░░░░░░░░░░░░░░░░  12.5%  (3)
+  ──────────────────────────────────────────
+  tracked from 24 public repos
 ```
-
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=nsixp&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00ff87&text_color=c9d1d9&icon_color=79c0ff&ring_color=00ff87" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nsixp&layout=compact&hide_border=true&bg_color=0d1117&title_color=00ff87&text_color=c9d1d9&langs_count=8" alt="Top languages" />
-</p>
-
-```text
-➜  ~
-```
-
 ## `>_` Naufal's Open Chess
 
 ```text
@@ -112,15 +144,13 @@ Something off? [Open an issue](https://github.com/nsixp/nsixp/issues) and mentio
 ## `>_` contact
 
 ```text
-$ cat contact.txt
+➜  ~ cat contact.txt
 
   web       https://dribbble.com/nephdev
   linkedin  https://linkedin.com/in/naufalitmam
   instagram https://instagram.com/nafxlab
   github    https://github.com/nsixp
-```
 
-```text
-$ echo "thanks for visiting!"
+➜  ~ echo "thanks for visiting!"
 thanks for visiting!
 ```
