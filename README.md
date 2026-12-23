@@ -51,20 +51,21 @@ different angle.
 
   github.com/nsixp
   ──────────────────────────────────────────
-  Public repos    25          Followers     3
-  Total stars      8          Following     2
+  Public repos  25          Followers     3
+  Total stars   8           Following     2
 
 ➜  ~ top-langs --user nsixp
 
-  HTML          ████████████░░░░░░░░  25.0%  (6)
-  JavaScript    ██████████░░░░░░░░░░  20.8%  (5)
-  TypeScript    ████████░░░░░░░░░░░░  16.7%  (4)
-  CSS           ████████░░░░░░░░░░░░  16.7%  (4)
-  Go            ████░░░░░░░░░░░░░░░░   8.3%  (2)
-  C / C# / SCSS ████░░░░░░░░░░░░░░░░  12.5%  (3)
+  HTML                 █████░░░░░░░░░░░░░░░   25.0%  (6)
+  JavaScript           ████░░░░░░░░░░░░░░░░   20.8%  (5)
+  CSS                  ███░░░░░░░░░░░░░░░░░   16.7%  (4)
+  TypeScript           ███░░░░░░░░░░░░░░░░░   16.7%  (4)
+  Go                   ██░░░░░░░░░░░░░░░░░░    8.3%  (2)
+  Other (C#, SCSS, C)  ██░░░░░░░░░░░░░░░░░░   12.5%  (3)
   ──────────────────────────────────────────
   tracked from 24 public repos
 ```
+
 ## `>_` Naufal's Open Chess
 
 ```text
