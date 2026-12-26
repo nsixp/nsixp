@@ -52,7 +52,7 @@ different angle.
   github.com/nsixp
   ──────────────────────────────────────────
   Public repos  25          Followers     3
-  Total stars   8           Following     2
+  Total stars   8           Following     3
 
 ➜  ~ top-langs --user nsixp
 
